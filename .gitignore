@@ -6,3 +6,7 @@
 */snippets
 */node_modules
 */components
+/.idea
+/.vscode
+/__pycache__
+/lib
