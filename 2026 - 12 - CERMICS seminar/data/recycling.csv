@@ -1,0 +1,34 @@
+series,samples,error
+"NGD (US)",6,0.621
+"NGD (US)",12,0.602
+"NGD (US)",17,0.494
+"NGD (US)",23,0.431
+"NGD (US)",29,0.278
+"NGD (US)",35,0.169
+"NGD (US)",40,0.0989
+"NGD (US)",44,0.148
+"NGD (US)",50,0.109
+"NGD (US)",55,0.034
+"NGD (US)",59,0.0186
+"NGD (OS)",6,0.527
+"NGD (OS)",12,0.357
+"NGD (OS)",18,0.259
+"NGD (OS)",28,0.0312
+"NGD (OS)",32,0.00949
+"NGD (OS)",38,0.000285
+"NGD (OS)",43,9.91e-05
+"NGD (OS)",47,0.000112
+"NGD (OS)",53,0.000102
+"NGD (OS)",57,0.000103
+"NGD (OS) recycle",6,0.527
+"NGD (OS) recycle",12,0.357
+"NGD (OS) recycle",18,0.259
+"NGD (OS) recycle",23,0.0898
+"NGD (OS) recycle",26,0.0313
+"NGD (OS) recycle",26,0.00012
+"NGD (OS) combined",6,0.624
+"NGD (OS) combined",10,0.334
+"NGD (OS) combined",13,0.247
+"NGD (OS) combined",13,0.107
+"NGD (OS) combined",15,0.056
+"NGD (OS) combined",15,8.74e-05

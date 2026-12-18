@@ -1,0 +1,63 @@
+\usepackage{amssymb}
+\usepackage{amsfonts}
+% One set of macros for the CERMICS seminar, the reduced order modelling deck and the natural gradient deck.
+% sets and operators
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vec}[1]{\mathbf{#1}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\span}{\operatorname{span}}
+\newcommand{\argmin}{\operatorname{arg\,min}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+% colours, the same as in the plots:
+% solution blue, approximation (model) red, parameters violet, measurements orange,
+% linear part orange-brown, non-linear part teal, tangent green, previous iterate brown / purple
+\newcommand{\colorU}{\color{1d4ed8}}
+\newcommand{\colorV}{\color{dc2626}}
+\newcommand{\colorM}{\color{dc2626}}
+\newcommand{\colorY}{\color{7c3aed}}
+\newcommand{\colorZ}{\color{ea580c}}
+\newcommand{\colorL}{\color{d97706}}
+\newcommand{\colorN}{\color{0d9488}}
+\newcommand{\colorT}{\color{16a34a}}
+\newcommand{\colorMprev}{\color{92400e}}
+\newcommand{\colorTprev}{\color{9333ea}}
+% the solution, its approximation, parameters, measurements, the solution manifold
+\newcommand{\u}{{\colorU u}}
+\newcommand{\v}{{\colorV v}}
+\newcommand{\tu}{{\colorV \tilde u}}
+\newcommand{\y}{{\colorY y}}
+\newcommand{\z}{{\colorZ z}}
+\newcommand{\cM}{{\colorU \mathcal{M}}}
+% reduced models: linear basis, its complement
+\newcommand{\Philin}{{\colorL \Phi}}
+\newcommand{\philin}{{\colorL \phi}}
+\newcommand{\Phiperp}{{\colorN \Phi_\perp}}
+\newcommand{\phiperp}{{\colorN \phi}}
+% natural gradient
+\newcommand{\params}{\theta}
+\newcommand{\vp}{{\colorM v_{\params}}}
+\newcommand{\vk}{{\colorM v_{k}}}
+\newcommand{\vkprev}{{\colorTprev v_{k-1}}}
+\newcommand{\dLdpj}{\frac{\partial L}{\partial \params_j}}
+\newcommand{\dAdpi}{{\colorT \frac{\partial A}{\partial \params_i}}}
+\newcommand{\dAdpj}{{\colorT \frac{\partial A}{\partial \params_j}}}
+\newcommand{\dAdp}{{\colorT \frac{\partial A}{\partial \params}}}
+\newcommand{\GradP}{\nabla_\params}
+\newcommand{\LossGrad}{\GradP \cL}
+\newcommand{\LossVGrad}{{\colorU \nabla \cL}}
+\newcommand{\kettheta}{|\theta \rangle}
+\newcommand{\bratheta}{\langle \theta}
+\newcommand{\ketthetai}{|\theta_i \rangle}
+\newcommand{\brathetai}{\langle \theta_i}
+\newcommand{\ketu}{|u \rangle}
+\newcommand{\brau}{\langle u}
